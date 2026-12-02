@@ -2,8 +2,8 @@
 
 # Wei Deng
 
-- Position: Graduate Student
-- Affiliation: shenzhen university
+- Position: Master's Student
+- Affiliation: Shenzhen University
 - Email: 2410815003@mails.szu.edu.cn
 
 ## Research Interests
