@@ -1,5 +1,17 @@
 ## Hi there 👋
 
+# Wei Deng
+
+- Position: Graduate Student
+- Affiliation: shenzhen university
+- Email: 2410815003@mails.szu.edu.cn
+
+## Research Interests
+
+- Robotics
+- Vision-Language-Action Models
+- Embodied Intelligence
+
 <!--
 **CNFHC/CNFHC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
